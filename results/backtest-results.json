@@ -1,0 +1,19 @@
+{
+  "timestamp": "2025-12-02T20:56:41.078Z",
+  "phase1": {
+    "STG/USDT": [],
+    "AXL/USDT": [],
+    "THE/USDT": [],
+    "SSV/USDT": [],
+    "BNSOL/USDT": []
+  },
+  "phase2": {},
+  "summary": {
+    "totalSymbols": 5,
+    "phase1": {
+      "avgROI": 0,
+      "bestSymbol": "",
+      "bestROI": null
+    }
+  }
+}

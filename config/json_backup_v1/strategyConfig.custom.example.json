@@ -1,0 +1,47 @@
+{
+  "scanner": {
+    "topN": 15,
+    "minVolume24h": 500000,
+    "excludeStablecoins": true,
+    "updateIntervalMinutes": 3
+  },
+  "periods": {
+    "fast": 3,
+    "slow": 21,
+    "timeframe": "3m"
+  },
+  "trading": {
+    "leverage": 6,
+    "direction": "long",
+    "stopLossPercent": 3,
+    "takeProfitPercent": 15
+  },
+  "soldiers": {
+    "type": "custom",
+    "soldiers": [
+      {
+        "id": "soldier-1",
+        "initialCapitalU": 5,
+        "goalTarget": 50,
+        "reinvestPercent": 100
+      },
+      {
+        "id": "soldier-2",
+        "initialCapitalU": 10,
+        "goalTarget": 100,
+        "reinvestPercent": 75
+      },
+      {
+        "id": "soldier-3",
+        "initialCapitalU": 20,
+        "goalTarget": 200,
+        "reinvestPercent": 50
+      }
+    ]
+  },
+  "risk": {
+    "maxDrawdownPercent": 15,
+    "maxDailyLossPercent": 8,
+    "cooldownMinutes": 30
+  }
+}

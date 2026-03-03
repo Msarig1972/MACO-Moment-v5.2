@@ -1,0 +1,187 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "StrategyConfig",
+  "type": "object",
+  "properties": {
+    "scanner": {
+      "type": "object",
+      "properties": {
+        "topN": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "description": "Top N gainers to scan"
+        },
+        "minVolume24h": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Minimum 24h volume in USDT"
+        },
+        "excludeStablecoins": {
+          "type": "boolean",
+          "description": "Exclude stablecoins from scanning"
+        },
+        "updateIntervalMinutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 60,
+          "description": "Scanner update interval"
+        }
+      },
+      "required": ["topN", "minVolume24h", "excludeStablecoins", "updateIntervalMinutes"],
+      "additionalProperties": false
+    },
+    "periods": {
+      "type": "object",
+      "properties": {
+        "fast": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "description": "Fast MA period"
+        },
+        "slow": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 500,
+          "description": "Slow MA period"
+        },
+        "timeframe": {
+          "type": "string",
+          "enum": ["3m", "5m", "15m"],
+          "description": "Candle timeframe"
+        }
+      },
+      "required": ["fast", "slow", "timeframe"],
+      "additionalProperties": false
+    },
+    "trading": {
+      "type": "object",
+      "properties": {
+        "leverage": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 50,
+          "description": "Maximum leverage"
+        },
+        "direction": {
+          "type": "string",
+          "enum": ["long", "short", "both"],
+          "description": "Trading direction"
+        },
+        "stopLossPercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Stop loss percentage"
+        },
+        "takeProfitPercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1000,
+          "description": "Take profit percentage"
+        },
+        "trailingStopPercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Trailing stop percentage"
+        }
+      },
+      "required": ["leverage", "direction"],
+      "additionalProperties": false
+    },
+    "soldiers": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "type": { "const": "uniform" },
+            "count": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "initialCapitalU": {
+              "type": "number",
+              "minimum": 0
+            },
+            "goalTarget": {
+              "type": "number",
+              "minimum": 0
+            },
+            "reinvestPercent": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "required": ["type", "count", "initialCapitalU", "goalTarget", "reinvestPercent"],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": { "const": "custom" },
+            "soldiers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": { "type": "string" },
+                  "initialCapitalU": { "type": "number", "minimum": 0 },
+                  "goalTarget": { "type": "number", "minimum": 0 },
+                  "reinvestPercent": { "type": "integer", "minimum": 0, "maximum": 100 }
+                },
+                "required": ["id", "initialCapitalU", "goalTarget", "reinvestPercent"],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 100
+            }
+          },
+          "required": ["type", "soldiers"],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "risk": {
+      "type": "object",
+      "properties": {
+        "maxDrawdownPercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Maximum drawdown before pause"
+        },
+        "maxDailyLossPercent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Maximum daily loss"
+        },
+        "cooldownMinutes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1440,
+          "description": "Cooldown after max loss"
+        }
+      },
+      "required": ["maxDrawdownPercent", "maxDailyLossPercent", "cooldownMinutes"],
+      "additionalProperties": false
+    },
+    "backtest": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "startDate": { "type": "string", "format": "date" },
+        "endDate": { "type": "string", "format": "date" },
+        "slippage": { "type": "number", "minimum": 0, "maximum": 1000 }
+      },
+      "required": ["enabled"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["scanner", "periods", "trading", "soldiers", "risk"],
+  "additionalProperties": false
+}

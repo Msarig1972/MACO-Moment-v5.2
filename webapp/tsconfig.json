@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.node.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "baseUrl": "."
+  },
+  "include": ["src"],
+  "exclude": [
+    "src/state/store.tsx.ts",
+    "src/__tests__/**",
+    "src/components/TradeDetailsModal.tsx",
+    "src/components/BacktestResultsTable.tsx",
+    "src/components/TradeDetailView.tsx",
+    "src/components/TradeHistory.tsx",
+    "src/components/BacktestResults.tsx",
+    "src/components/ControlsBar.tsx",
+    "src/components/TemplateEditor.tsx",
+    "src/lib/tradeFilter.ts",
+    "src/pages/SoldierDetails.tsx"
+  ]
+}

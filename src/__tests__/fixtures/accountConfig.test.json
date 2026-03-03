@@ -1,0 +1,29 @@
+{
+  "accounts": [
+    {
+      "AccountID": "Test-Acc-A",
+      "Exchange": "binance",
+      "APIKey": "test_key_A",
+      "APISecret": "test_secret_A",
+      "RiskProfileLink": "profile1"
+    },
+    {
+      "AccountID": "Test-Acc-B",
+      "Exchange": "binance",
+      "APIKey": "test_key_B",
+      "APISecret": "test_secret_B",
+      "RiskProfileLink": "profile1"
+    }
+  ],
+  "profiles": {
+    "profile1": {
+      "Name": "Profile 1",
+      "Soldiers": 2,
+      "InitialCapitalU": 10,
+      "GoalTarget": 100,
+      "ReinvestPercent": 100,
+      "Leverage": 3,
+      "Direction": "both"
+    }
+  }
+}

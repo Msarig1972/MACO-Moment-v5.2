@@ -1,0 +1,400 @@
+{
+  "simulation": {
+    "soldierId": "MSFB_FUT_3X_BO_170226_10_PP",
+    "symbol": "INITUSDT",
+    "startISO": "2026-02-14T00:00:00.000Z",
+    "discoveryStartISO": "2026-02-14T00:00:00.000Z",
+    "lockedStartISO": "2026-02-17T00:00:00.000Z",
+    "endISO": "2026-02-17T01:00:00.000Z",
+    "durationDays": 3.0416666666666665,
+    "discoveryDays": 3,
+    "lockedExecutionDays": 0.041666666666666664,
+    "lockedStepHours": 1,
+    "lockedManualInspectorIntervalHours": 12,
+    "strategyLockEnabled": true,
+    "completedAtISO": "2026-02-17T19:24:56.606Z",
+    "runtimeMs": 18430,
+    "thresholds": {
+      "minWinRatePercent": 60,
+      "maxDrawdownPercent": 10,
+      "minRoiPercent": 0,
+      "maxTradesPerDay": 3
+    }
+  },
+  "baseline": {
+    "startingEquity": 10,
+    "discoveryEndingEquity": 35.32666279069767,
+    "endingEquity": 35.32666279069767,
+    "endingStatus": "active",
+    "endingPosition": "flat",
+    "endingCapital": 10
+  },
+  "lockedCombo": {
+    "comboKey": "S3_M_1d_atr1x_none_3d_1h",
+    "smoothingLength": 3,
+    "useMacdFilter": true,
+    "tfCombination": "1d",
+    "checkInterval": "1h",
+    "slType": "atr1x",
+    "tpType": "none",
+    "riskScore": 320.02771102325573,
+    "netRoiPercent": 253.26662790697668,
+    "winRatePercent": 100,
+    "maxDrawdownPercent": 0,
+    "totalTrades": 1
+  },
+  "discovery": {
+    "topResults": [
+      {
+        "rank": 1,
+        "comboKey": "S3_M_1d_atr1x_none_3d_1h",
+        "riskScore": 320.02771102325573,
+        "roiPercent": 253.26662790697668,
+        "winRatePercent": 100,
+        "maxDrawdownPercent": 0,
+        "smoothingLength": 3,
+        "useMacdFilter": true,
+        "tfCombination": "1d",
+        "checkInterval": "1h",
+        "slType": "atr1x",
+        "tpType": "none",
+        "totalTrades": 1
+      },
+      {
+        "rank": 2,
+        "comboKey": "S3_M_1d_atr2x_none_3d_1h",
+        "riskScore": 320.02771102325573,
+        "roiPercent": 253.26662790697668,
+        "winRatePercent": 100,
+        "maxDrawdownPercent": 0,
+        "smoothingLength": 3,
+        "useMacdFilter": true,
+        "tfCombination": "1d",
+        "checkInterval": "1h",
+        "slType": "atr2x",
+        "tpType": "none",
+        "totalTrades": 1
+      },
+      {
+        "rank": 3,
+        "comboKey": "S3_M_1d_atr3x_none_3d_1h",
+        "riskScore": 320.02771102325573,
+        "roiPercent": 253.26662790697668,
+        "winRatePercent": 100,
+        "maxDrawdownPercent": 0,
+        "smoothingLength": 3,
+        "useMacdFilter": true,
+        "tfCombination": "1d",
+        "checkInterval": "1h",
+        "slType": "atr3x",
+        "tpType": "none",
+        "totalTrades": 1
+      }
+    ],
+    "performanceSummary": {
+      "roiPercent": 253.26662790697668,
+      "winRatePercent": 100,
+      "maxDrawdownPercent": 0,
+      "tradesPerDay": 0.3333333333333333,
+      "totalClosedTrades": 1,
+      "winningTrades": 1,
+      "losingTrades": 0,
+      "startingEquity": 10,
+      "endingEquity": 35.32666279069767,
+      "netPnlDollar": 25.326662790697668
+    },
+    "tradeLog": [
+      {
+        "id": 1,
+        "direction": "long",
+        "status": "closed",
+        "source": "DISCOVERY_BACKTEST",
+        "entryTimestamp": 1771027200000,
+        "exitTimestamp": 1771282800000,
+        "entryTime": "2026-02-14T00:00:00.000Z",
+        "exitTime": "2026-02-16T23:00:00.000Z",
+        "entryPrice": 0.0688,
+        "exitPrice": 0.12691,
+        "pnlPercent": 253.26662790697674,
+        "pnlDollar": null,
+        "totalFees": null,
+        "entryFees": null,
+        "exitFees": null,
+        "entrySlippagePercent": null,
+        "exitSlippagePercent": null,
+        "entrySignalPrice": null,
+        "exitSignalPrice": null,
+        "exitReason": "END_OF_BACKTEST",
+        "phase": "discovery",
+        "reportTradeId": "discovery-1"
+      }
+    ]
+  },
+  "lockedExecution": {
+    "performanceSummary": {
+      "roiPercent": 0,
+      "winRatePercent": 0,
+      "maxDrawdownPercent": 0,
+      "tradesPerDay": 0,
+      "totalClosedTrades": 0,
+      "winningTrades": 0,
+      "losingTrades": 0,
+      "startingEquity": 35.32666279069767,
+      "endingEquity": 35.32666279069767,
+      "netPnlDollar": 0
+    },
+    "tradeLog": []
+  },
+  "combined": {
+    "performanceSummary": {
+      "roiPercent": 253.26662790697668,
+      "winRatePercent": 100,
+      "maxDrawdownPercent": 0,
+      "tradesPerDay": 0.32876712328767127,
+      "totalClosedTrades": 1,
+      "winningTrades": 1,
+      "losingTrades": 0,
+      "startingEquity": 10,
+      "endingEquity": 35.32666279069767,
+      "netPnlDollar": 25.326662790697668
+    },
+    "tradeLog": [
+      {
+        "id": 1,
+        "direction": "long",
+        "status": "closed",
+        "source": "DISCOVERY_BACKTEST",
+        "entryTimestamp": 1771027200000,
+        "exitTimestamp": 1771282800000,
+        "entryTime": "2026-02-14T00:00:00.000Z",
+        "exitTime": "2026-02-16T23:00:00.000Z",
+        "entryPrice": 0.0688,
+        "exitPrice": 0.12691,
+        "pnlPercent": 253.26662790697674,
+        "pnlDollar": null,
+        "totalFees": null,
+        "entryFees": null,
+        "exitFees": null,
+        "entrySlippagePercent": null,
+        "exitSlippagePercent": null,
+        "entrySignalPrice": null,
+        "exitSignalPrice": null,
+        "exitReason": "END_OF_BACKTEST",
+        "phase": "discovery",
+        "reportTradeId": "discovery-1"
+      }
+    ]
+  },
+  "eventTimeline": [
+    {
+      "index": 1,
+      "type": "discovery_backtest_complete",
+      "phase": "discovery",
+      "timestamp": 1771286400000,
+      "timeISO": "2026-02-17T00:00:00.000Z",
+      "success": true,
+      "message": "Locked combo selected: S3_M_1d_atr1x_none_3d_1h",
+      "lockedCombo": {
+        "comboKey": "S3_M_1d_atr1x_none_3d_1h",
+        "smoothingLength": 3,
+        "useMacdFilter": true,
+        "tfCombination": "1d",
+        "checkInterval": "1h",
+        "slType": "atr1x",
+        "tpType": "none",
+        "riskScore": 320.02771102325573,
+        "netRoiPercent": 253.26662790697668,
+        "winRatePercent": 100,
+        "maxDrawdownPercent": 0,
+        "totalTrades": 1
+      },
+      "topResults": [
+        {
+          "rank": 1,
+          "comboKey": "S3_M_1d_atr1x_none_3d_1h",
+          "riskScore": 320.02771102325573,
+          "roiPercent": 253.26662790697668,
+          "winRatePercent": 100,
+          "maxDrawdownPercent": 0,
+          "smoothingLength": 3,
+          "useMacdFilter": true,
+          "tfCombination": "1d",
+          "checkInterval": "1h",
+          "slType": "atr1x",
+          "tpType": "none",
+          "totalTrades": 1
+        },
+        {
+          "rank": 2,
+          "comboKey": "S3_M_1d_atr2x_none_3d_1h",
+          "riskScore": 320.02771102325573,
+          "roiPercent": 253.26662790697668,
+          "winRatePercent": 100,
+          "maxDrawdownPercent": 0,
+          "smoothingLength": 3,
+          "useMacdFilter": true,
+          "tfCombination": "1d",
+          "checkInterval": "1h",
+          "slType": "atr2x",
+          "tpType": "none",
+          "totalTrades": 1
+        },
+        {
+          "rank": 3,
+          "comboKey": "S3_M_1d_atr3x_none_3d_1h",
+          "riskScore": 320.02771102325573,
+          "roiPercent": 253.26662790697668,
+          "winRatePercent": 100,
+          "maxDrawdownPercent": 0,
+          "smoothingLength": 3,
+          "useMacdFilter": true,
+          "tfCombination": "1d",
+          "checkInterval": "1h",
+          "slType": "atr3x",
+          "tpType": "none",
+          "totalTrades": 1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "gap_recovery",
+      "phase": "locked_execution",
+      "timestamp": 1771290000000,
+      "timeISO": "2026-02-17T01:00:00.000Z",
+      "windowStartISO": "2026-02-17T00:00:00.000Z",
+      "windowEndISO": "2026-02-17T01:00:00.000Z",
+      "success": true,
+      "message": "Recovered 1 candles (0 trades) through 2026-02-17T01:00:00.000Z",
+      "recoveredCandles": 1,
+      "processedCandles": 1,
+      "signalsGenerated": 0,
+      "tradesExecuted": 0
+    }
+  ],
+  "tradeLog": [
+    {
+      "id": 1,
+      "direction": "long",
+      "status": "closed",
+      "source": "DISCOVERY_BACKTEST",
+      "entryTimestamp": 1771027200000,
+      "exitTimestamp": 1771282800000,
+      "entryTime": "2026-02-14T00:00:00.000Z",
+      "exitTime": "2026-02-16T23:00:00.000Z",
+      "entryPrice": 0.0688,
+      "exitPrice": 0.12691,
+      "pnlPercent": 253.26662790697674,
+      "pnlDollar": null,
+      "totalFees": null,
+      "entryFees": null,
+      "exitFees": null,
+      "entrySlippagePercent": null,
+      "exitSlippagePercent": null,
+      "entrySignalPrice": null,
+      "exitSignalPrice": null,
+      "exitReason": "END_OF_BACKTEST",
+      "phase": "discovery",
+      "reportTradeId": "discovery-1"
+    }
+  ],
+  "performanceSummary": {
+    "roiPercent": 253.26662790697668,
+    "winRatePercent": 100,
+    "maxDrawdownPercent": 0,
+    "tradesPerDay": 0.32876712328767127,
+    "totalClosedTrades": 1,
+    "winningTrades": 1,
+    "losingTrades": 0,
+    "startingEquity": 10,
+    "endingEquity": 35.32666279069767,
+    "netPnlDollar": 25.326662790697668
+  },
+  "strategyTimeline": [],
+  "confluenceBacktestTimeline": [],
+  "inspectorFindings": {
+    "all": {
+      "runs": [
+        {
+          "eventType": "discovery_backtest",
+          "trigger": "manual",
+          "phase": "discovery",
+          "eventTimestamp": 1771286400000,
+          "eventTimeISO": "2026-02-17T00:00:00.000Z",
+          "context": {
+            "comboKey": "S3_M_1d_atr1x_none_3d_1h",
+            "riskScore": 320.02771102325573,
+            "discoveryTrades": 1
+          },
+          "runSummary": {
+            "id": "insp_1771286400000_uvcu7hqs",
+            "startedAt": "2026-02-17T00:00:00.000Z",
+            "completedAt": "2026-02-17T00:00:00.000Z",
+            "trigger": "manual",
+            "soldiersInspected": 1,
+            "tradesInspected": 0,
+            "signalsInspected": 0,
+            "candlesInspected": 1604,
+            "findingsTotal": 0,
+            "findingsCritical": 0,
+            "findingsWarning": 0,
+            "status": "COMPLETED",
+            "error": null,
+            "durationMs": 33
+          },
+          "findings": []
+        }
+      ],
+      "totalRuns": 1,
+      "totalFindings": 0,
+      "criticalFindings": 0,
+      "warningFindings": 0
+    },
+    "byPhase": {
+      "discovery": {
+        "runs": [
+          {
+            "eventType": "discovery_backtest",
+            "trigger": "manual",
+            "phase": "discovery",
+            "eventTimestamp": 1771286400000,
+            "eventTimeISO": "2026-02-17T00:00:00.000Z",
+            "context": {
+              "comboKey": "S3_M_1d_atr1x_none_3d_1h",
+              "riskScore": 320.02771102325573,
+              "discoveryTrades": 1
+            },
+            "runSummary": {
+              "id": "insp_1771286400000_uvcu7hqs",
+              "startedAt": "2026-02-17T00:00:00.000Z",
+              "completedAt": "2026-02-17T00:00:00.000Z",
+              "trigger": "manual",
+              "soldiersInspected": 1,
+              "tradesInspected": 0,
+              "signalsInspected": 0,
+              "candlesInspected": 1604,
+              "findingsTotal": 0,
+              "findingsCritical": 0,
+              "findingsWarning": 0,
+              "status": "COMPLETED",
+              "error": null,
+              "durationMs": 33
+            },
+            "findings": []
+          }
+        ],
+        "totalRuns": 1,
+        "totalFindings": 0,
+        "criticalFindings": 0,
+        "warningFindings": 0
+      },
+      "lockedExecution": {
+        "runs": [],
+        "totalRuns": 0,
+        "totalFindings": 0,
+        "criticalFindings": 0,
+        "warningFindings": 0
+      }
+    }
+  }
+}

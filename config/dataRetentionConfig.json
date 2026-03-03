@@ -1,0 +1,66 @@
+{
+  "$schema": "./schemas/dataRetentionConfig.schema.json",
+  "description": "Data retention and cleanup configuration for MACO Moment system",
+  
+  "candleRetention": {
+    "description": "Candle retention periods by timeframe (in days)",
+    "byTimeframe": {
+      "1m": 14,
+      "3m": 14,
+      "5m": 14,
+      "15m": 14,
+      "30m": 14,
+      "1h": 30,
+      "4h": 30,
+      "1d": 30,
+      "1w": 180
+    },
+    "safetyMinDaysForActiveSoldiers": 30,
+    "enabled": true
+  },
+  
+  "backtestRetention": {
+    "description": "Backtest session retention rules",
+    "deleteSessionsOlderThanHours": 24,
+    "protectTop10ForDays": 7,
+    "protectActiveSoldierStrategies": true,
+    "enabled": true
+  },
+  
+  "tradeLogRetention": {
+    "description": "Trade log retention rules",
+    "liveTrading": {
+      "deleteOlderThanDays": -1,
+      "description": "Live trades are NEVER deleted (-1 = keep forever)"
+    },
+    "paperTrading": {
+      "deleteOlderThanDays": 30,
+      "keepHistoryForActiveSoldiers": true,
+      "description": "Paper trades older than 30 days deleted, but active soldiers keep summary"
+    },
+    "enabled": true
+  },
+  
+  "signalLogRetention": {
+    "description": "Signal log retention (per soldier)",
+    "maxEntriesPerSoldier": 5000,
+    "enabled": true
+  },
+  
+  "dbGrowthMonitoring": {
+    "description": "Database growth monitoring and alerting",
+    "enabled": true,
+    "alertThresholdPercent": 20,
+    "logFilePath": "./logs/db-growth.log",
+    "trackTables": ["candles", "trade_logs", "signal_logs", "backtest_sessions", "backtest_results", "soldiers"]
+  },
+  
+  "scheduledTasks": {
+    "description": "Cron schedule for cleanup tasks (server timezone)",
+    "backtestCleanup": "0 2 * * *",
+    "candlePruning": "0 4 * * *",
+    "paperTradeCleanup": "0 5 * * *",
+    "dbGrowthMonitoring": "0 6 * * *",
+    "weeklyVacuum": "0 4 * * 0"
+  }
+}

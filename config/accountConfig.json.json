@@ -1,0 +1,21 @@
+[
+  {
+    "id": "binance-1764287877315",
+    "exchange": "binance",
+    "apiKey": "06eBCwpFZjqL4CJ5sZbpknb6RRzEqCrkoU8I9XXzt96DYJotOCG0MVM5TYUyHjtl",
+    "apiSecret": "oiB2zKTKkfjY7s8pDfdXdWYIfs93qAkoGsS8PnGNyUc0voBd7qDdybElqUFopnkM",
+    "riskProfile": "default",
+    "active": true,
+    "displayName": "MS SPO FUT BNC"
+  },
+  {
+    "id": "binance-1764705738831",
+    "exchange": "binance",
+    "apiKey": "06eBCwpFZjqL4CJ5sZbpknb6RRzEqCrkoU8I9XXzt96DYJotOCG0MVM5TYUyHjtl",
+    "apiSecret": "oiB2zKTKkfjY7s8pDfdXdWYIfs93qAkoGsS8PnGNyUc0voBd7qDdybElqUFopnkM",
+    "subAccount": "",
+    "riskProfile": "default",
+    "active": true,
+    "displayName": "MS SPO FUT MM"
+  }
+]

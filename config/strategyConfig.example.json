@@ -1,0 +1,38 @@
+{
+  "scanner": {
+    "topN": 10,
+    "minVolume24h": 1000000,
+    "excludeStablecoins": true,
+    "updateIntervalMinutes": 5
+  },
+  "periods": {
+    "fast": 2,
+    "slow": 50,
+    "timeframe": "5m"
+  },
+  "trading": {
+    "leverage": 10,
+    "direction": "both",
+    "stopLossPercent": 5,
+    "takeProfitPercent": 10,
+    "trailingStopPercent": 3
+  },
+  "soldiers": {
+    "type": "uniform",
+    "count": 5,
+    "initialCapitalU": 10,
+    "goalTarget": 100,
+    "reinvestPercent": 100
+  },
+  "risk": {
+    "maxDrawdownPercent": 20,
+    "maxDailyLossPercent": 10,
+    "cooldownMinutes": 60
+  },
+  "backtest": {
+    "enabled": false,
+    "startDate": "2024-01-01",
+    "endDate": "2024-12-31",
+    "slippage": 5
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "accounts": [
+    {
+      "AccountID": "Binance-Primary",
+      "Exchange": "binance",
+      "APIKey": "your_binance_api_key",
+      "APISecret": "your_binance_api_secret",
+      "RiskProfileLink": "default"
+    },
+    {
+      "AccountID": "Binance-Secondary",
+      "Exchange": "binance",
+      "APIKey": "your_binance_api_key_2",
+      "APISecret": "your_binance_api_secret_2",
+      "RiskProfileLink": "default"
+    }
+  ],
+  "profiles": {
+    "default": {
+      "Name": "Default Profile",
+      "Soldiers": 5,
+      "InitialCapitalU": 10,
+      "GoalTarget": 100,
+      "ReinvestPercent": 100,
+      "Leverage": 6,
+      "Direction": "both"
+    }
+  }
+}

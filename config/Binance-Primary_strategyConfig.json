@@ -1,0 +1,54 @@
+{
+  "topNScan": 5,
+  "soldiers": {
+    "type": "uniform",
+    "count": 2,
+    "initialCapitalU": 10,
+    "goalTarget": 1000,
+    "reinvestPercent": 100
+  },
+  "timeframes": [
+    "3m",
+    "5m",
+    "15m"
+  ],
+  "backtestPeriods": [
+    "1D",
+    "3D"
+  ],
+  "optimizationFrequency": "1h",
+  "marketType": "futures",
+  "riskControls": {
+    "leverage": 6,
+    "direction": "both",
+    "exitMode": [
+      "OCO",
+      "MA_Crossover"
+    ],
+    "adxFilter": [
+      "off",
+      "on"
+    ],
+    "slMultipliers": [
+      0.5,
+      1,
+      1.5,
+      2
+    ],
+    "tpMultipliers": [
+      2,
+      3,
+      4,
+      5,
+      8
+    ],
+    "feesPercent": 0.1,
+    "slippagePercent": 0.1
+  },
+  "maTypes": [
+    "SMA",
+    "EMA",
+    "WMA",
+    "HMA"
+  ]
+}

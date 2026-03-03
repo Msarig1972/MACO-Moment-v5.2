@@ -1,0 +1,41 @@
+[
+  {
+    "id": "template-default",
+    "name": "Default Conservative",
+    "initialCapitalU": 10,
+    "goalTarget": 100,
+    "reinvestPercent": 50,
+    "leverage": 3,
+    "marketType": "futures",
+    "direction": "both",
+    "riskProfile": "conservative",
+    "stopLoss": 2,
+    "takeProfit": 5
+  },
+  {
+    "id": "template-aggressive",
+    "name": "Aggressive Growth",
+    "initialCapitalU": 20,
+    "goalTarget": 500,
+    "reinvestPercent": 100,
+    "leverage": 10,
+    "marketType": "futures",
+    "direction": "both",
+    "riskProfile": "aggressive",
+    "stopLoss": 5,
+    "takeProfit": 15
+  },
+  {
+    "id": "template-scalper",
+    "name": "Scalper Quick",
+    "initialCapitalU": 5,
+    "goalTarget": 50,
+    "reinvestPercent": 30,
+    "leverage": 5,
+    "marketType": "futures",
+    "direction": "long",
+    "riskProfile": "moderate",
+    "stopLoss": 1,
+    "takeProfit": 2
+  }
+]

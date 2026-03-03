@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AccountConfig",
+  "type": "object",
+  "properties": {
+    "accounts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "AccountID": { "type": "string" },
+          "Exchange": { "type": "string", "enum": ["binance", "bybit", "kucoinfutures"] },
+          "APIKey": { "type": "string" },
+          "APISecret": { "type": "string" },
+          "Password": { "type": ["string", "null"] },
+          "SubAccount": { "type": ["string", "null"] },
+          "RiskProfileLink": { "type": "string" }
+        },
+        "required": ["AccountID", "Exchange", "APIKey", "APISecret", "RiskProfileLink"],
+        "additionalProperties": false
+      }
+    },
+    "profiles": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "Name": { "type": "string" },
+          "Soldiers": { "type": "integer", "minimum": 1 },
+          "InitialCapitalU": { "type": "number", "minimum": 0 },
+          "GoalTarget": { "type": "number", "minimum": 0 },
+          "ReinvestPercent": { "type": "integer", "minimum": 0, "maximum": 100 },
+          "Leverage": { "type": "number", "minimum": 1 },
+          "Direction": { "type": "string", "enum": ["long", "short", "both"] }
+        },
+        "required": ["Name", "Soldiers", "InitialCapitalU", "GoalTarget", "ReinvestPercent", "Leverage", "Direction"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["accounts", "profiles"],
+  "additionalProperties": false
+}
